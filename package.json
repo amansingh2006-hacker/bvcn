@@ -1,0 +1,28 @@
+{
+  "name": "urban-air-assistant",
+  "version": "1.2.0",
+  "description": "GenAI assistant that helps families handle severe winter smog with location-aware, low-emission routines.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:coverage": "node --test --experimental-test-coverage",
+    "lint": "eslint .",
+    "typecheck": "tsc -p .",
+    "format": "prettier --write .",
+    "check": "npm run lint && npm run typecheck && npm test",
+    "dev": "vercel dev"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^22.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^6.0.0"
+  }
+}
